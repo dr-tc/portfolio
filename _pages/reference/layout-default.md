@@ -1,7 +1,9 @@
 ---
+sitemap: false
+reference: true
 title: "Default Layout"
 layout: default
-permalink: /pages/default/
+permalink: /reference/layouts/default/
 ---
 
 This page uses the `default` layout. It is a minimal wrapper around your content.

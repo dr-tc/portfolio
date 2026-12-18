@@ -1,7 +1,9 @@
 ---
+sitemap: false
+reference: true
 title: "Single Layout"
 layout: single
-permalink: /pages/single/
+permalink: /reference/layouts/single/
 skills:
   - name: "Unity"
     icon: "fab fa-fw fa-unity"

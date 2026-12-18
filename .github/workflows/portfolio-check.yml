@@ -1,0 +1,27 @@
+# Builds your site the same way GitHub Pages does, then checks it for
+# leftover template text, placeholder images, broken links and missing alt text.
+# Results: Actions tab > latest "Portfolio check" run > Summary.
+# See docs/08-before-you-submit.md
+name: Portfolio check
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    # The template itself is full of placeholders on purpose, so skip it there.
+    if: github.repository != 'dr-tc/portfolio'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the site
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - name: Check the site
+        run: python3 .github/scripts/check_portfolio.py ./_site .

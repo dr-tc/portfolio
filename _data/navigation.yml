@@ -1,39 +1,19 @@
-# main links
+# The menu at the top of every page.
+# These four pages are what employers expect. Rename a title if you like,
+# but keep the menu short and general so it still works as you add projects.
 main:
-  - title: "Home"
-    url: /
   - title: "Projects"
     url: /projects/
-    children:
-      - title: "Game Jam"
-        url: /projects/game-jam/
-      - title: "Capstone"
-        url: /projects/capstone/
-  - title: "Pages"
-    url: /pages/
-    children:
-      - title: "Default Layout"
-        url: /pages/default/
-      - title: "Single Layout"
-        url: /pages/single/
-      - title: "Splash Layout"
-        url: /pages/splash/
-  - title: "Components"
-    url: /components/
- 
+  - title: "About"
+    url: /about/
+  - title: "Contact"
+    url: /contact/
 
-# Sidebar menu for the Projects page
-projects:
-  - title: "Game Jam"
-    url: /projects/game-jam/
-  - title: "Capstone"
-    url: /projects/capstone/
-
-# Sidebar menu for the Pages page
+# Sidebar for the template's reference pages (delete with _pages/reference)
 pages:
   - title: "Default Layout"
-    url: /pages/default/
+    url: /reference/layouts/default/
   - title: "Single Layout"
-    url: /pages/single/
+    url: /reference/layouts/single/
   - title: "Splash Layout"
-    url: /pages/splash/
+    url: /reference/layouts/splash/

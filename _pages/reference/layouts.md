@@ -1,7 +1,9 @@
 ---
+sitemap: false
+reference: true
 title: "Pages"
 layout: single
-permalink: /pages/
+permalink: /reference/layouts/
 sidebar:
   title: "Page Templates"
   nav:

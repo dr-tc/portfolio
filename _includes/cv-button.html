@@ -1,0 +1,4 @@
+{% comment %} Shows a Download CV button when "cv" is set in _config.yml {% endcomment %}
+{% if site.cv %}
+  {% include button url=site.cv label="Download my CV" class="btn--primary btn--large" target="_blank" %}
+{% endif %}

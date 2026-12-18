@@ -1,0 +1,30 @@
+{% comment %}
+  Shows project cards in a grid.
+  Usage: {% include project-cards.html %}                 all projects
+         {% include project-cards.html featured=true %}   only projects with featured: true
+  Projects are sorted by the "order" value in each project's front matter (1 = first).
+{% endcomment %}
+{% assign projects = site.projects | sort: "order" %}
+<div class="feature__wrapper project-cards">
+  {% for p in projects %}
+    {% if include.featured and p.featured != true %}{% continue %}{% endif %}
+    <div class="feature__item">
+      <div class="archive__item">
+        {% if p.teaser %}
+          <div class="archive__item-teaser">
+            <img src="{{ p.teaser | relative_url }}" alt="{{ p.teaser_alt | default: p.title }}">
+          </div>
+        {% endif %}
+        <div class="archive__item-body">
+          <h2 class="archive__item-title">{{ p.title }}</h2>
+          {% if p.role %}<p class="project-card__role"><strong>{{ p.role }}</strong>{% if p.team_size %} · team of {{ p.team_size }}{% endif %}</p>{% endif %}
+          {% if p.summary %}<div class="archive__item-excerpt">{{ p.summary | markdownify }}</div>{% endif %}
+          {% if p.tools %}
+            <ul class="skill-card__badges">{% for t in p.tools %}<li>{{ t }}</li>{% endfor %}</ul>
+          {% endif %}
+          <p><a href="{{ p.url | relative_url }}" class="btn btn--primary">Read case study</a></p>
+        </div>
+      </div>
+    </div>
+  {% endfor %}
+</div>

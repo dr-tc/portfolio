@@ -1,39 +1,29 @@
 ---
-title: "Page Title"
+# HOME PAGE: an employer decides in seconds whether to keep reading.
+# Say who you are, what you do, and show your best work straight away.
+title: "Your Name"
 layout: splash
 permalink: /
 header:
-  overlay_color: "#000"
+  overlay_color: "#1c1c1c"
+  # overlay_image: /assets/images/your-banner.jpg   # optional: a wide screenshot from your best game
   overlay_filter: "0.5"
-  overlay_image: /assets/images/placeholder.png
   actions:
-    - label: "Download CV"
-      url: "https://drive.google.com/file/d/1ePqrAcar-abcMBgLCd7uo0HUbZDd929t/preview"
-      target: "_blank"
-
-
-excerpt: "You can add text here."
-intro: 
-  - excerpt: 'You can also add text like this....'
-feature_row:
-  - image_path: /assets/images/placeholder.png
-    alt: "placeholder image 1"
-    title: "Placeholder 1"
-    excerpt: "This is some sample content that goes here with **Markdown** formatting."
-  - image_path: /assets/images/placeholder.png
-    alt: "placeholder image 2"
-    title: "Placeholder 2"
-    excerpt: "This is some sample content that goes here with **Markdown** formatting."
-    url: "#test-link"
-    btn_label: "Read More"
-    btn_class: "btn--primary"
-  - image_path: /assets/images/placeholder.png
-    alt: "placeholder image 4"
-    title: "Placeholder 3"
-    excerpt: "This is some sample content that goes here with **Markdown** formatting."
+    - label: "See my projects"
+      url: "/projects/"
+excerpt: "TODO: your specialism in one line, e.g. Gameplay programmer and level designer, BSc Game Design & Development at Ulster University."
 ---
 
-{% include feature_row id="intro" type="center" %}
+## Hello, I'm Your Name
 
-{% include feature_row %}
+TODO: two or three sentences. What you make, what you are best at, and what you are looking for (for example a placement in 2027). Keep it about your work, not your love of games.
 
+{% include cv-button.html %}
+
+## Featured projects
+
+{% include project-cards.html featured=true %}
+
+## Skills
+
+{% include skills skills=site.data.skills %}

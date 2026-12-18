@@ -1,81 +1,92 @@
-# Basic site settings (edit these first)
-title: "Student Portfolio" # Site title shown in the browser and header
+# =====================================================================
+#  STEP 1: EDIT THIS SECTION FIRST (see docs/01-getting-started.md)
+#  After saving, wait about a minute and refresh your live site.
+# =====================================================================
+title: "Your Name | Game Developer" # Shown in the browser tab and the header
 title_separator: "-"
-subtitle: # site tagline that appears below site title in masthead
-description: "A simple portfolio starter for games students." # Short site summary
-name: "Therese Charles"
-url: "https://dr-tc.github.io" # Your GitHub Pages domain
-baseurl: "/portfolio" # Repo name if site is in a project repo, blank for user/org site
-locale: "en-GB" # Language/region
-logo: "/assets/images/logo-placeholder.png" # path of logo image to display in the masthead
-masthead_title: # overrides the website title displayed in the masthead, use " " for no title
-copyright: # "copyright" name, defaults to site.title
-copyright_url: # "copyright" URL, defaults to site.url
-# Theme settings (used by the existing CSS)
-minimal_mistakes_skin    : "air" # "default", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
-favicon: "/assets/images/favicon.png" # Favicon path (update this file)
-favicon_version: 1 # Increment to force browsers to refresh the favicon
+subtitle: # Optional tagline under the site title
+description: "Portfolio of Your Name, game developer." # One sentence. Search engines and link previews show this.
+name: "Your Name"
+url: "https://YOUR-GITHUB-USERNAME.github.io" # Your GitHub Pages address, no slash at the end
+baseurl: "/portfolio" # "/" + your repository name. Leave blank if the repo is called YOUR-USERNAME.github.io
+locale: "en-GB" # UK English
+logo: # Optional. Path to a square logo, e.g. "/assets/images/logo.png"
+masthead_title: # Overrides the header title. Use " " to hide it.
+copyright: # Name in the footer. Defaults to the site title.
+copyright_url:
 
+# Look and feel (see docs/07-changing-the-look.md)
+minimal_mistakes_skin: "air" # "default", "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
+favicon: "/assets/images/favicon.png"
+favicon_version: 1 # Increase this number to make browsers show a new favicon
 
+# Your CV (see docs/04-adding-your-cv.md)
+# Upload your PDF to assets/downloads/ and put its path here.
+# Leave blank to hide every "Download CV" button.
+cv: # e.g. "/assets/downloads/Jo-Bloggs-CV.pdf"
 
-# Site Author
+# =====================================================================
+#  STEP 2: YOUR PROFESSIONAL LINKS
+#  Only fill in links you are happy for an employer to see.
+#  A link with no url is hidden automatically.
+# =====================================================================
 author:
-  name: "Student Name" # Name of the student
-  avatar: # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio: "Add short bio here" # Bio of the student
-  location: "Add location here" # Location of the student
-  email: # Email of the student
+  name: "Your Name"
+  avatar: # Optional photo, e.g. "/assets/images/me.jpg"
+  bio: "TODO: one line about what you do, e.g. Gameplay programmer and level designer."
+  location: # City or region only. Never your home address.
+  email:
 
-  # Author links
   links:
-    - label: "Email" # Email link
-      icon: "fas fa-fw fa-envelope-square"
-      # url: "mailto:your.name@email.com"
-    - label: "Website" # Website link
-      icon: "fas fa-fw fa-link"
-      # url: "https://your-website.com"
-    - label: "Twitter" # Twitter link
-      icon: "fab fa-fw fa-twitter-square"
-      # url: "https://twitter.com/"
-    - label: "Facebook" # Facebook link
-      icon: "fab fa-fw fa-facebook-square"
-      # url: "https://facebook.com/"
-    - label: "GitHub" # GitHub link
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: # "https://www.linkedin.com/in/your-name"
+    - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      # url: "https://github.com/"
-    - label: "Instagram"
-      icon: "fab fa-fw fa-instagram"
-      # url: "https://instagram.com/"
+      url: # "https://github.com/your-username"
+    - label: "itch.io"
+      icon: "fab fa-fw fa-itch-io"
+      url: # "https://your-name.itch.io"
+    - label: "ArtStation"
+      icon: "fab fa-fw fa-artstation"
+      url: # "https://www.artstation.com/your-name"
 
-# Site Footer
-footer: # Site footer
-  links: # Footer links
-    - label: "Twitter" # Twitter link
-      icon: "fab fa-fw fa-twitter-square"
-      url: "https://twitter.com/"
+footer:
+  links:
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: # same as above
       target: "_blank"
-    - label: "Facebook" # Facebook link
-      icon: "fab fa-fw fa-facebook-square"
-      # url:
-      target: "_blank"
-    - label: "GitHub" # GitHub link
+    - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      # url:
+      url:
       target: "_blank"
-    - label: "GitLab" # GitLab link
-      icon: "fab fa-fw fa-gitlab"
-      # url:
+    - label: "itch.io"
+      icon: "fab fa-fw fa-itch-io"
+      url:
       target: "_blank"
-    - label: "Bitbucket" # Bitbucket link
-      icon: "fab fa-fw fa-bitbucket"
-      # url:
-      target: "_blank"
-    - label: "Instagram" # Instagram link
-      icon: "fab fa-fw fa-instagram"
-      # url:
+    - label: "ArtStation"
+      icon: "fab fa-fw fa-artstation"
+      url:
       target: "_blank"
   since: "2026" # Year shown in the footer
 
+# =====================================================================
+#  You should not need to change anything below this line.
+# =====================================================================
+
+# Projects: every file in the _projects folder becomes a project page
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
 
 # Reading files (what Jekyll includes/excludes)
 include:
@@ -90,8 +101,11 @@ exclude:
   - package.json
   - package-lock.json
   - Rakefile
-  - /docs
-  - /test
+  - docs
+  - test
+  - README.md
+  - LICENSE
+  - staticman.yml
 
 # Conversion (Markdown)
 markdown: kramdown

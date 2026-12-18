@@ -1,19 +1,11 @@
 ---
 title: "Projects"
 layout: single
+classes: wide
 permalink: /projects/
-sidebar:
-  title: "Projects"
-  nav:
-    - projects
+excerpt: "Case studies of my game projects."
 ---
 
-Welcome to the projects page. This is where you can list your game projects.
+TODO: one sentence introducing your work, e.g. Games and prototypes I have built in Unity, Godot and on paper, solo and in teams.
 
-You can use this page to show a reel of all projects and then have a separate page for each project.
-
-
-
-
-
-
+{% include project-cards.html %}

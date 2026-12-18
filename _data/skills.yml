@@ -1,0 +1,22 @@
+# Your skills, shown on the Home and About pages.
+# Evidence beats adjectives: say what you BUILT with each skill.
+# Icons: https://fontawesome.com/icons (copy the class, e.g. "fab fa-fw fa-unity")
+# Use either years: (a number) or level_label: ("Beginner", "Intermediate", "Confident").
+
+- name: "Unity"
+  icon: "fab fa-fw fa-unity"
+  badges: ["C#", "2D", "3D"]
+  text: "TODO: what you built with it, e.g. Programmed enemy AI and a save system for a team platformer."
+  level_label: "Intermediate"
+
+- name: "Game Design"
+  icon: "fas fa-fw fa-gamepad"
+  badges: ["Mechanics", "Level design", "Playtesting"]
+  text: "TODO: evidence, e.g. Designed and balanced a board game over five playtest rounds."
+  level_label: "Beginner"
+
+- name: "Teamwork"
+  icon: "fas fa-fw fa-users"
+  badges: ["Git", "Agile", "Presenting"]
+  text: "TODO: evidence, e.g. Ran sprint planning for a five-person game jam team."
+  level_label: "Intermediate"

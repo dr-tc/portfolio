@@ -1,7 +1,9 @@
 ---
+sitemap: false
+reference: true
 title: "Components"
 layout: default
-permalink: /components/
+permalink: /reference/components/
 gallery_gameplay:
   # Recommended: width "240px" to "320px" keeps a neat grid
   - url: /assets/images/placeholder.png
@@ -76,7 +78,11 @@ feature_row:
     excerpt: "This is some sample content that goes here with **Markdown** formatting."
 ---
 
-This page is a workspace for demonstrating available components. 
+<div class="notice--warning" markdown="1">
+**Reference page: delete the `_pages/reference` folder before you submit.**
+This page shows every component the template supports, so you can copy the code into your own pages. It is not linked from your menu. The step-by-step guides are in the [`docs` folder](https://github.com/dr-tc/portfolio/tree/master/docs) of the template.
+</div>
+
 Examples of the following below:
 1. [Text](#text)
 2. [Hyperlink](#hyperlink)
@@ -92,7 +98,7 @@ Examples of the following below:
 12. [Skills](#skills)
 13. [Feature row](#feature-row)
 14. [Contact Form](#contact-form)
-15. 
+15. [Two-column layout](#two-column)
 
 
 ## 1. Use markdown to format text {#text}
@@ -122,7 +128,6 @@ What is a favicon? To use one on your site, go to <a href="https://favicon.io/" 
 {% include gallery id="gallery_gameart" layout="third" thumb_height="180px" %}
 
 ## 9. Video - Look at the `video` include to see how it handles vidoes from different sources. Also be mindful to only extract and use the `video id`.  {#video}
-Let's talk about the Rick Roll phenomena...
 {% include video id="dQw4w9WgXcQ" provider="youtube" %}
 
 ## 10. Standard button - Look at the `button` include to see the available keys. {#standard-button}
@@ -147,14 +152,14 @@ Let's talk about the Rick Roll phenomena...
 ## 13. Feature row - An excellent way to showcase projects or other hidden talents that you might have. Look at the `feature_row` include for available keys.  {#feature-row}
 {% include feature_row %}
 
-## 14. Embedded Google Form. If you are going to add a Contact form then we need to adjust some settings in Google. Ask me about this.  {#contact-form}
+## 14. Embedded Google Form. If you are going to add a Contact form then we need to adjust some settings in Google. See `docs/06-contact-form.md` for the settings.  {#contact-form}
 {% include google-form
   title="Contact Me"
   src="https://forms.gle/XsbApFoRjn7r24jy6"
   height="800"
 %}
 
-## 15. Add a two-column layout to a page. 
+## 15. Add a two-column layout to a page. {#two-column}
 <div style="display:flex; flex-wrap:wrap; gap:2rem; align-items:flex-start;">
 
   <!-- LEFT: text content -->

@@ -1,7 +1,9 @@
 ---
+sitemap: false
+reference: true
 title: "Splash Layout"
 layout: splash
-permalink: /pages/splash/
+permalink: /reference/layouts/splash/
 header:
   overlay_color: "#000"
   overlay_filter: "0.35"

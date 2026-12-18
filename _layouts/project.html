@@ -1,0 +1,32 @@
+---
+layout: single
+---
+{% comment %}
+  Layout for project case studies (files in the _projects folder).
+  The facts box is built from the project's front matter, so students
+  only fill in the fields at the top of the file.
+{% endcomment %}
+<div class="project-facts">
+  <dl>
+    {% if page.role %}<dt>My role</dt><dd>{{ page.role }}</dd>{% endif %}
+    {% if page.team_size %}<dt>Team</dt><dd>{% if page.team_size == 1 %}Solo project{% else %}{{ page.team_size }} people{% endif %}</dd>{% endif %}
+    {% if page.duration %}<dt>Duration</dt><dd>{{ page.duration }}</dd>{% endif %}
+    {% if page.context %}<dt>Context</dt><dd>{{ page.context }}</dd>{% endif %}
+    {% if page.tools %}<dt>Tools</dt><dd><ul class="skill-card__badges">{% for t in page.tools %}<li>{{ t }}</li>{% endfor %}</ul></dd>{% endif %}
+  </dl>
+  {% if page.play_url or page.code_url %}
+  <p>
+    {% if page.play_url %}<a href="{{ page.play_url }}" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Play it</a>{% endif %}
+    {% if page.code_url %}<a href="{{ page.code_url }}" class="btn btn--inverse" target="_blank" rel="noopener noreferrer">View the code</a>{% endif %}
+  </p>
+  {% endif %}
+</div>
+
+{% if page.video_id %}
+  {% assign video_provider = page.video_provider | default: "youtube" %}
+  {% include video id=page.video_id provider=video_provider %}
+{% endif %}
+
+{{ content }}
+
+<p><a href="{{ '/projects/' | relative_url }}">&larr; All projects</a></p>
